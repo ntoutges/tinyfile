@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>TiNY FTP</title>
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/style.css">
+
+    <script src="socket.io/socket.io.js"></script>
+    <script src="/script.ts" type="module" defer></script>
+</head>
+
+<body>
+
+    <h1 class="header">TiNy FTP</h1>
+
+    <input type="file" id="file-input">
+
+
+    <!-- Upload progress area -->
+    <div class="upload-progress"></div>
+
+    <!-- Template for upload progress items -->
+    <template id="progress-template">
+        <div class="progress-item">
+            <span class="file-name"></span>
+            <div class="progress-bar-container">
+                <div class="progress-bar"></div>
+            </div>
+            <span class="progress-text">0%</span>
+        </div>
+
+        <a class="download" download>
+            <li class="name"></li>
+        </a>
+    </template>
+
+
+    <ul class="files"></ul>
+
+</body>
+
+</html>
